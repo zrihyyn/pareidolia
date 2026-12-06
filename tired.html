@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style/style.css">
+        <link rel="icon" type="image/png" href="asset/tnj.png">
+        <link rel="preload" href="Agipo-Regular.woff2" as="font" type="font/woff2" crossorigin>
+        <title>winter angel</title>
+      </head>
+<body class="zzz">
+    <a href="/more-gnome.html" class="page-link"></a>
+
+    <div class="rand is-264">
+        <img src="asset/btt3.png" alt="">
+    </div>
+
+    <div class="container">
+        <div class="main">
+            <p id="tired"></p>
+        </div>
+    </div>
+    <script>
+      const link = document.querySelector('.page-link');
+    
+      if (link) {
+        link.addEventListener('click', function (e) {
+          const href = this.getAttribute('href');
+          if (!href) return;
+    
+          e.preventDefault();
+          document.body.classList.add('is-leaving');
+    
+          setTimeout(() => {
+            window.location.href = href;
+          }, 250);
+        });
+      }
+    </script>
+</body>
+</html>

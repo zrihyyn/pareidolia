@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style/style.css">
+        <link rel="icon" type="image/png" href="asset/tnj.png">
+        <link rel="preload" href="Agipo-Regular.woff2" as="font" type="font/woff2" crossorigin>
+        <title>butter and fly</title>
+      </head>
+<body class="butter and fly">
+    <a href="/brown.html" class="page-link"></a>
+
+    <div class="rand is-251">
+        <img src="asset/bt.png" alt="">
+    </div>
+    <div class="rand is-252">
+        <img src="asset/bt4.png" alt="">
+    </div>
+    <div class="rand is-253">
+        <img src="asset/bt19.png" alt="">
+    </div>
+    <div class="rand is-254">
+        <img src="asset/bt23.png" alt="">
+    </div>
+    <div class="rand is-255">
+        <img src="asset/bt11.png" alt="">
+    </div>
+    <div class="rand is-256">
+        <img src="asset/bt17.png" alt="">
+    </div>
+    <div class="rand is-257">
+        <img src="asset/bt27.png" alt="">
+    </div>
+    <div class="rand is-258">
+        <img src="asset/bt12.png" alt="">
+    </div>
+    <div class="container">
+        <div class="main">
+            <p id="gh"></p>
+        </div>
+    </div>
+    <script>
+      const link = document.querySelector('.page-link');
+    
+      if (link) {
+        link.addEventListener('click', function (e) {
+          const href = this.getAttribute('href');
+          if (!href) return;
+    
+          e.preventDefault();
+          document.body.classList.add('is-leaving');
+    
+          setTimeout(() => {
+            window.location.href = href;
+          }, 250);
+        });
+      }
+    </script>
+</body>
+</html>

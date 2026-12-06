@@ -1496,6 +1496,96 @@ a:hover {
   left: 2vw;
 }
 
+.is-247 {
+  top: 3vh;
+  left: 12vw;
+}
+
+.is-248 {
+  top: 30vh;
+  right: 10vw;
+}
+
+.is-249 {
+  bottom: 7vh;
+  right: 20vw;
+}
+
+.is-250 {
+  bottom: 9vh;
+  right: 10vw;
+}
+
+.is-251 {
+  top: 10vh;
+  left: 5vw;
+}
+
+.is-252 {
+  top: 10vh;
+  right: 4vw;
+}
+
+.is-253 {
+  bottom: 5vh;
+  left: 30vw;
+}
+
+.is-254 {
+  bottom: 10vh;
+  left: 8vw;
+}
+
+.is-255 {
+  bottom: 40vh;
+  right: 10vw;
+}
+
+.is-256 {
+  bottom: 6vh;
+  right: 18vw;
+}
+
+.is-257 {
+  bottom: 5vh;
+  right: 17vw;
+}
+
+.is-258 {
+  top: 25vh;
+  left: 30vw;
+}
+
+.is-259 {
+  top: 10vh;
+  left: 4vw;
+}
+
+.is-260 {
+  top: 17vh;
+  left: 30vw;
+}
+
+.is-261 {
+  bottom: 2vh;
+  left: 8vw;
+}
+
+.is-262 {
+  bottom: 40vh;
+  right: 10vw;
+}
+
+.is-263 {
+  bottom: 6vh;
+  right: 38vw;
+}
+
+.is-264 {
+  bottom: 10vh;
+  left: 40vw;
+}
+
 .is-1 img {
   height: calc(var(--base-size) * 3);
 }
@@ -2500,6 +2590,78 @@ a:hover {
   height: calc(var(--base-size) * 2);
 }
 
+.is-247 img {
+  height: calc(var(--base-size) * 3);
+}
+
+.is-248 img {
+  height: calc(var(--base-size) * 1.2);
+}
+
+.is-249 img {
+  height: calc(var(--base-size) * 3);
+}
+
+.is-250 img {
+  height: calc(var(--base-size) * 2);
+}
+
+.is-251 img {
+  height: calc(var(--base-size) * 0.8);
+}
+
+.is-252 img {
+  height: calc(var(--base-size) * 1);
+}
+
+.is-253 img {
+  height: calc(var(--base-size) * 1);
+}
+
+.is-254 img {
+  height: calc(var(--base-size) * 1);
+}
+
+.is-255 img {
+  height: calc(var(--base-size) * 1);
+}
+
+.is-256 img {
+  height: calc(var(--base-size) * 0.6);
+}
+
+.is-257 img {
+  height: calc(var(--base-size) * 5);
+}
+
+.is-258 img {
+  height: calc(var(--base-size) * 1);
+}
+
+.is-259 img {
+  height: calc(var(--base-size) * 1.5);
+}
+
+.is-260 img {
+  height: calc(var(--base-size) * 2);
+}
+
+.is-261 img {
+  height: calc(var(--base-size) * 1.6);
+}
+
+.is-262 img {
+  height: calc(var(--base-size) * 2.4);
+}
+
+.is-263 img {
+  height: calc(var(--base-size) * 2);
+}
+
+.is-264 img {
+  height: calc(var(--base-size) * 4.6);
+}
+
 @media screen and (max-width: 768px) {
   html {
     font-size: 1.4rem;
@@ -3358,6 +3520,69 @@ a:hover {
   .is-228 {
     top: 1vh;
     right: 15vw;
+  }
+  .is-250 {
+    top: auto;
+    bottom: 40vh;
+    right: 2vw;
+  }
+  .is-251 {
+    top: 3vh;
+    left: 5vw;
+  }
+  .is-252 {
+    top: 10vh;
+    right: 4vw;
+  }
+  .is-253 {
+    bottom: 2vh;
+    left: 20vw;
+  }
+  .is-254 {
+    bottom: 10vh;
+    left: 5vw;
+  }
+  .is-255 {
+    bottom: 60vh;
+    right: 10vw;
+  }
+  .is-256 {
+    bottom: 6vh;
+    right: 18vw;
+  }
+  .is-257 {
+    bottom: 3vh;
+    right: 17vw;
+  }
+  .is-258 {
+    top: 25vh;
+    left: 30vw;
+  }
+  .is-259 {
+    top: 3vh;
+    left: 4vw;
+  }
+  .is-260 {
+    top: 20vh;
+    left: 30vw;
+  }
+  .is-261 {
+    bottom: 2vh;
+    left: 20vw;
+  }
+  .is-262 {
+    bottom: 40vh;
+    right: 6vw;
+  }
+  .is-263 {
+    bottom: 20vh;
+    right: auto;
+    left: 5vw;
+  }
+  .is-264 {
+    bottom: 28vh;
+    right: auto;
+    left: 7vw;
   }
   .name {
     margin-left: 32vw;

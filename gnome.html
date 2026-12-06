@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style/style.css">
+        <link rel="icon" type="image/png" href="asset/tnj.png">
+        <link rel="preload" href="Agipo-Regular.woff2" as="font" type="font/woff2" crossorigin>
+        <title>Gnome Invasion?!</title>
+      </head>
+<body class="gnome">
+    <a href="" class="page-link"></a>
+
+    <div class="rand is-226">
+        <img src="asset/gnome 6.png" alt="">
+    </div>
+      
+      <div class="rand is-227" href="">
+        <img src="asset/gnome 22.png" alt="">
+      </div>
+
+    <div class="rand is-228" href="">
+        <img src="asset/gnome 13.png" alt="">
+    </div>
+
+    <div class="rand is-228-1" href="">
+      <img src="asset/gnome 14.png" alt="">
+  </div>
+
+
+
+
+    <div class="container">
+        <div class="main">
+            <p id="gn"></p>
+        </div>
+    </div>
+    <script>
+      const link = document.querySelector('.page-link');
+    
+      if (link) {
+        link.addEventListener('click', function (e) {
+          const href = this.getAttribute('href');
+          if (!href) return;
+    
+          e.preventDefault();
+          document.body.classList.add('is-leaving');
+    
+          setTimeout(() => {
+            window.location.href = href;
+          }, 250);
+        });
+      }
+    </script>
+</body>
+</html>
