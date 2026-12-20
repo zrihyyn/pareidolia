@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     const images = Array.from(
-        { length: 52 },
+        { length: 60 },
         (_, i) => `images/ch${i + 1}.png`
     );
 
