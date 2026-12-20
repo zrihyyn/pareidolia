@@ -87,6 +87,97 @@ button:hover {
   animation: reveal 0.8s ease;
 }
 
+#gallery-button {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  font-size: 12pt;
+  font-weight: normal;
+  text-decoration: none;
+  color: #959595;
+}
+
+#gallery-button:hover {
+  color: #000000;
+}
+
+#gallery-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: white;
+  color: black;
+  overflow-y: auto;
+  padding: 20px;
+  font-family: "Times New Roman", serif;
+  font-size: 12pt;
+}
+
+.gallery-header {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 10000;
+  background: transparent;
+  padding: 0;
+}
+
+#close-gallery {
+  background-color: black;
+  color: white;
+  font-family: inherit;
+  font-size: 12pt;
+  font-weight: normal;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 0;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#close-gallery:hover {
+  background-color: #333333;
+  color: white;
+}
+
+#gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 30px;
+  padding: 40px 0;
+}
+
+#gallery-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1/1;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.gallery-footer {
+  text-align: center;
+  font-size: 12pt;
+  padding: 30px 0;
+}
+
+@media screen and (max-width: 900px) {
+  #gallery-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+@media screen and (max-width: 480px) {
+  #gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+  }
+  #gallery-button {
+    right: 12px;
+    bottom: 15px;
+    font-size: 10pt;
+  }
+}
 @keyframes reveal {
   from {
     opacity: 0;
