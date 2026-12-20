@@ -32,7 +32,7 @@ function randomizeTitle() {
 randomizeTitle();
 
     const images = Array.from(
-        { length: 20 },
+        { length: 34 },
         (_, i) => `images/ch${i + 1}.png`
     );
 
