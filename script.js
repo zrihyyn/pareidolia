@@ -1,7 +1,6 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    // Color palette
 
     const colors = [
         "#2238FF",
@@ -13,7 +12,6 @@ document.addEventListener("DOMContentLoaded", () => {
     ];
 
 
-    // Random color function
 
     function getRandomColor() {
         return colors[
@@ -21,8 +19,6 @@ document.addEventListener("DOMContentLoaded", () => {
         ];
     }
 
-
-    // Random title colors
 
     const introTitle =
         document.getElementById("intro-title");
@@ -49,7 +45,6 @@ document.addEventListener("DOMContentLoaded", () => {
     randomizeTitle();
 
 
-    // 53 Jamie images
 
     const images = Array.from(
         { length: 52 },
@@ -57,7 +52,6 @@ document.addEventListener("DOMContentLoaded", () => {
     );
 
 
-    // Elements
 
     const inputScreen =
         document.getElementById("input-screen");
@@ -81,7 +75,6 @@ document.addEventListener("DOMContentLoaded", () => {
         document.getElementById("holiday-message");
 
 
-    // Gallery elements
 
     const galleryButton =
         document.getElementById("gallery-button");
@@ -96,7 +89,6 @@ document.addEventListener("DOMContentLoaded", () => {
         document.getElementById("close-gallery");
 
 
-    // Random Jamie
 
     let lastImage = -1;
 
@@ -127,7 +119,7 @@ document.addEventListener("DOMContentLoaded", () => {
         holidayImage.src = images[randomIndex];
 
 
-        // Holiday message
+
 
         holidayMessage.textContent =
             "happy winter holidays, ";
@@ -140,7 +132,6 @@ document.addEventListener("DOMContentLoaded", () => {
         holidayMessage.appendChild(nameSpan);
 
 
-        // Show result screen
 
         inputScreen.hidden = true;
         resultScreen.hidden = false;
@@ -148,12 +139,10 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 
-    // Find button
 
     findButton.addEventListener("click", findHoliday);
 
 
-    // Enter key
 
     nameInput.addEventListener("keydown", (event) => {
 
@@ -164,7 +153,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 
-    // Again button
 
     againButton.addEventListener("click", () => {
 
@@ -179,7 +167,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 
-    // Create gallery images
+
 
     let galleryCreated = false;
 
@@ -206,7 +194,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
 
-    // Open gallery
 
     galleryButton.addEventListener("click", () => {
 
@@ -220,7 +207,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
 
-    // Close gallery
 
     function hideGallery() {
 
@@ -233,7 +219,6 @@ document.addEventListener("DOMContentLoaded", () => {
     closeGallery.addEventListener("click", hideGallery);
 
 
-    // Close gallery with Escape key
 
     document.addEventListener("keydown", (event) => {
 
