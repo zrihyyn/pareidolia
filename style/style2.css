@@ -95,12 +95,22 @@ button:hover {
   font-weight: normal;
   text-decoration: none;
   color: #959595;
+  animation: galleryBlink 2s ease-in-out infinite;
 }
 
 #gallery-button:hover {
+  animation: none;
   color: #000000;
 }
 
+@keyframes galleryBlink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.15;
+  }
+}
 #gallery-screen {
   position: fixed;
   inset: 0;
