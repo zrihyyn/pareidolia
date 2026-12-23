@@ -106,16 +106,24 @@ button:hover {
     font-size: 12pt;
     font-weight: normal;
 
-    text-decoration: none;
-    color: #959595;
+    padding: 8px 14px;
 
-    animation: galleryBlink 2s ease-in-out infinite;
+    background: white;
+    color: black;
+
+    border: 1px solid black;
+    border-radius: 0;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
 }
 
 #gallery-button:hover {
-    animation: none;
-    color: #000000;
+    background: black;
+    color: white;
 }
+
 @keyframes galleryBlink {
     0%, 100% {
         opacity: 1;
